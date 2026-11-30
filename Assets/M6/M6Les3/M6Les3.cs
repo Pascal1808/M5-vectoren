@@ -27,6 +27,6 @@ public class M6Les3 : MonoBehaviour
         vectors[1].transform.position = rocket.position;
 
         vectors[0].vector = velocity;
-        vectors[1].vector = acceleration;
+        vectors[1].vector = acceleration;   
     }
 }
